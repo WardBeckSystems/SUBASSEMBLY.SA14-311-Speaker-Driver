@@ -22,8 +22,8 @@ Drawing numbers read `14-311-tt-sss`: tt the kind of drawing (02 schematic, 06 c
 
 ### SA14-311
 
-- [1996 - M445 - B 14-311-02-001 - SA14-311 SPEAKER DRIVER - SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.METER.M445-Extended-Range-Meter/blob/HEAD/SCHEMATICS/1996%20-%20M445%20-%20B%2014-311-02-001%20-%20SA14-311%20SPEAKER%20DRIVER%20-%20SCHEMATIC.jpg) · `MODULES.METER.M445-Extended-Range-Meter`
-- [1996 - M445 - B 14-311-06-001 - SA14-311 SPEAKER DRIVER - COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.METER.M445-Extended-Range-Meter/blob/HEAD/SCHEMATICS/1996%20-%20M445%20-%20B%2014-311-06-001%20-%20SA14-311%20SPEAKER%20DRIVER%20-%20COMPONENT%20LAYOUT.jpg) · `MODULES.METER.M445-Extended-Range-Meter`
+- [1996 - M445 - [DWG 14-311-02-001] - SA14-311 SPEAKER DRIVER - SCHEMATIC.jpg](https://github.com/WardBeckSystems/MODULES.METER.M445-Extended-Range-Meter/blob/HEAD/SCHEMATICS/1996%20-%20M445%20-%20%5BDWG%2014-311-02-001%5D%20-%20SA14-311%20SPEAKER%20DRIVER%20-%20SCHEMATIC.jpg) · `MODULES.METER.M445-Extended-Range-Meter`
+- [1996 - M445 - [DWG 14-311-06-001] - SA14-311 SPEAKER DRIVER - COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/MODULES.METER.M445-Extended-Range-Meter/blob/HEAD/SCHEMATICS/1996%20-%20M445%20-%20%5BDWG%2014-311-06-001%5D%20-%20SA14-311%20SPEAKER%20DRIVER%20-%20COMPONENT%20LAYOUT.jpg) · `MODULES.METER.M445-Extended-Range-Meter`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
